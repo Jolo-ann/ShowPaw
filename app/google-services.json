@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663188872532",
+    "project_id": "mad-showpaw",
+    "storage_bucket": "mad-showpaw.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663188872532:android:4d6c6c38cf180079a93cc1",
+        "android_client_info": {
+          "package_name": "com.example.showpaw"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4l_r_5hW3LGWCfvhoCNzt1_v7APGiGGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

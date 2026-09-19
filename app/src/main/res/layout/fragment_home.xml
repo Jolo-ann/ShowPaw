@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HEADER: LOGO + CART BUTTON -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:gravity="center_vertical"
+            android:background="#6A1B9A">
+
+            <ImageView
+                android:id="@+id/showpawLogo"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/showpaw"
+                android:contentDescription="ShowPaw Logo" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+        </LinearLayout>
+
+        <!-- MAIN BODY -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- TRENDING PET FASHION TITLE -->
+            <TextView
+                android:id="@+id/homeHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Trending Pet Fashion"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:padding="16dp"
+                android:textColor="#2B1737" />
+
+            <!-- TRENDING PET FASHION SCROLL -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="8dp">
+
+                    <!-- ITEM 1 -->
+                    <LinearLayout
+                        android:layout_width="150dp"
+                        android:layout_height="200dp"
+                        android:orientation="vertical"
+                        android:background="#F8F8F8"
+                        android:layout_marginEnd="12dp"
+                        android:padding="8dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/bucket_hat" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Bucket Hat"
+                            android:textSize="14sp"
+                            android:textColor="#2B1737"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:paddingTop="4dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="$15.99"
+                            android:textSize="14sp"
+                            android:textColor="#FF5722"
+                            android:textStyle="bold"
+                            android:paddingTop="2dp" />
+                    </LinearLayout>
+
+                    <!-- ITEM 2 -->
+                    <LinearLayout
+                        android:layout_width="150dp"
+                        android:layout_height="200dp"
+                        android:orientation="vertical"
+                        android:background="#F8F8F8"
+                        android:layout_marginEnd="12dp"
+                        android:padding="8dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/christmas_dress" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Christmas Dress"
+                            android:textSize="14sp"
+                            android:textColor="#2B1737"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:paddingTop="4dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="$9.99"
+                            android:textSize="14sp"
+                            android:textColor="#FF5722"
+                            android:textStyle="bold"
+                            android:paddingTop="2dp" />
+                    </LinearLayout>
+
+                    <!-- ITEM 3 -->
+                    <LinearLayout
+                        android:layout_width="150dp"
+                        android:layout_height="200dp"
+                        android:orientation="vertical"
+                        android:background="#F8F8F8"
+                        android:layout_marginEnd="12dp"
+                        android:padding="8dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/doctor_costume" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Doctor Costume"
+                            android:textSize="14sp"
+                            android:textColor="#2B1737"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:paddingTop="4dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="$15.99"
+                            android:textSize="14sp"
+                            android:textColor="#FF5722"
+                            android:textStyle="bold"
+                            android:paddingTop="2dp" />
+                    </LinearLayout>
+
+                    <!-- ITEM 4 -->
+                    <LinearLayout
+                        android:layout_width="150dp"
+                        android:layout_height="200dp"
+                        android:orientation="vertical"
+                        android:background="#F8F8F8"
+                        android:layout_marginEnd="12dp"
+                        android:padding="8dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/reeses_costume" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Reese's Costume"
+                            android:textSize="14sp"
+                            android:textColor="#2B1737"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:paddingTop="4dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="$19.99"
+                            android:textSize="14sp"
+                            android:textColor="#FF5722"
+                            android:textStyle="bold"
+                            android:paddingTop="2dp" />
+                    </LinearLayout>
+
+                    <!-- ITEM 5 -->
+                    <LinearLayout
+                        android:layout_width="150dp"
+                        android:layout_height="200dp"
+                        android:orientation="vertical"
+                        android:background="#F8F8F8"
+                        android:layout_marginEnd="12dp"
+                        android:padding="8dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/suit_jacket" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Suit Jacket"
+                            android:textSize="14sp"
+                            android:textColor="#2B1737"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:paddingTop="4dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="$17.99"
+                            android:textSize="14sp"
+                            android:textColor="#FF5722"
+                            android:textStyle="bold"
+                            android:paddingTop="2dp" />
+                    </LinearLayout>
+
+                    <!-- ITEM 6 -->
+                    <LinearLayout
+                        android:layout_width="150dp"
+                        android:layout_height="200dp"
+                        android:orientation="vertical"
+                        android:background="#F8F8F8"
+                        android:layout_marginEnd="12dp"
+                        android:padding="8dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/warm_jumpsuit" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Warm Jumpsuit"
+                            android:textSize="14sp"
+                            android:textColor="#2B1737"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:paddingTop="4dp" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="$21.99"
+                            android:textSize="14sp"
+                            android:textColor="#FF5722"
+                            android:textStyle="bold"
+                            android:paddingTop="2dp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- PET NEWS SECTION -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pet News"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#2B1737"
+                android:padding="16dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="#F8F8F8"
+                    android:padding="10dp"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/news"
+                        android:scaleType="centerCrop" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:paddingStart="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Why Dogs Tilt Their Heads"
+                            android:textColor="#2B1737"
+                            android:textStyle="bold"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="New study shows dogs tilt their heads to better understand human speech."
+                            android:textSize="14sp"
+                            android:textColor="#444"
+                            android:maxLines="2"
+                            android:ellipsize="end" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="#F8F8F8"
+                    android:padding="10dp"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/news"
+                        android:scaleType="centerCrop" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:paddingStart="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="How Luxury Brands are Expanding into Pet Products"
+                            android:textColor="#2B1737"
+                            android:textStyle="bold"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Many luxury and mainstream fashion brands are getting into pet wear. Collections now include designer-style collars, jackets, carriers, and even matching owner-pet outfits."
+                            android:textSize="14sp"
+                            android:textColor="#444"
+                            android:maxLines="2"
+                            android:ellipsize="end" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- PET NEWS SECTION -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pet Magazine"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#2B1737"
+                android:padding="16dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="#F8F8F8"
+                    android:padding="10dp"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/pets"
+                        android:scaleType="centerCrop" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:paddingStart="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Pet Age"
+                            android:textColor="#2B1737"
+                            android:textStyle="bold"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="recently released its 2025 “Power 50” list spotlighting the 50 most influential companies in the global pet-products market."
+                            android:textSize="14sp"
+                            android:textColor="#444"
+                            android:maxLines="2"
+                            android:ellipsize="end" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/introduction_background"
+    tools:context=".RegisterActivity">
+
+    <!-- ShowPaw Logo -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        app:srcCompat="@drawable/showpaw"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="60dp"/>
+
+    <!-- App Name -->
+    <TextView
+        android:id="@+id/appName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ShowPaw"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2B1737"
+        app:layout_constraintTop_toBottomOf="@id/logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/header"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Let's Register!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2B1737"
+        app:layout_constraintTop_toBottomOf="@id/appName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Already have an account? -->
+    <TextView
+        android:id="@+id/loginRedirect"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Log in"
+        android:textSize="14sp"
+        android:textColor="#432856"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp"/>
+
+    <!-- First Name -->
+    <EditText
+        android:id="@+id/firstName"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:hint="First Name"
+        android:background="@color/white"
+        android:textAlignment="center"
+        android:singleLine="true"
+        android:imeOptions="actionNext"
+        app:layout_constraintTop_toBottomOf="@id/loginRedirect"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="35dp"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Last Name -->
+    <EditText
+        android:id="@+id/lastName"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:hint="Last Name"
+        android:background="@color/white"
+        android:textAlignment="center"
+        android:singleLine="true"
+        android:imeOptions="actionNext"
+        app:layout_constraintTop_toBottomOf="@id/firstName"
+        app:layout_constraintStart_toStartOf="@id/firstName"
+        app:layout_constraintEnd_toEndOf="@id/firstName"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Email -->
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:hint="Email"
+        android:background="@color/white"
+        android:textAlignment="center"
+        android:singleLine="true"
+        android:imeOptions="actionNext"
+        app:layout_constraintTop_toBottomOf="@id/lastName"
+        app:layout_constraintStart_toStartOf="@id/lastName"
+        app:layout_constraintEnd_toEndOf="@id/lastName"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:hint="Password"
+        android:background="@color/white"
+        android:inputType="textPassword"
+        android:textAlignment="center"
+        android:singleLine="true"
+        android:imeOptions="actionDone"
+        app:layout_constraintTop_toBottomOf="@id/email"
+        app:layout_constraintStart_toStartOf="@id/email"
+        app:layout_constraintEnd_toEndOf="@id/email"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Register Button -->
+    <Button
+        android:id="@+id/button_register"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Register"
+        app:layout_constraintTop_toBottomOf="@id/password"
+        app:layout_constraintStart_toStartOf="@id/password"
+        app:layout_constraintEnd_toEndOf="@id/password"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Facebook Button -->
+    <Button
+        android:id="@+id/facebook_button"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Facebook"
+        android:textAllCaps="false"
+        android:backgroundTint="#3b5998"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/button_register"
+        app:layout_constraintStart_toStartOf="@id/button_register"
+        app:layout_constraintEnd_toStartOf="@id/google_button"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="10dp"/>
+
+    <!-- Google Button -->
+    <Button
+        android:id="@+id/google_button"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="Google"
+        android:textAllCaps="false"
+        android:backgroundTint="#DB4437"
+        android:textColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/button_register"
+        app:layout_constraintStart_toEndOf="@id/facebook_button"
+        app:layout_constraintEnd_toEndOf="@id/button_register"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="10dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
